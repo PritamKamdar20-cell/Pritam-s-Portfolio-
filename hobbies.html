@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0818">
+  <title>Pritam's Portfolio</title>
+  <link rel="icon" href="Assets/favicon.ico" type="image/x-icon">
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem('pritam-portfolio-theme');
+        const systemLight = window.matchMedia('(prefers-color-scheme: light)').matches;
+        const light = saved === 'light' || (saved !== 'dark' && saved !== 'system' && systemLight) || (saved === 'system' && systemLight);
+        if (light) document.documentElement.dataset.initialTheme = 'light';
+      } catch (_) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="/">
+      <img src="Assets/favicon.ico" alt="">
+      Pritam's Portfolio
+    </a>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="biodata.html">BioData</a></li>
+        <li><a href="#illustration">Illustration</a></li>
+        <li><a href="#music">Music</a></li>
+        <li><a href="#animation">Animation</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="illustration">
+      <div class="project-card" date-date="2026-11-29">
+        <img src="Assets/Images/IMG_20261130_181246_20261130_181258.jpg" alt="Uchiha Madara illustration">
+        <p class="title">Uchiha Madara</p>
+        <p class="sno">1</p>
+        <p class="description">A colourless drawing of Madara Uchiha.</p>
+        <p class="date">29/11/2026</p>
+      </div>
+    </section>
+    <section id="music">
+      <div class="project-card" date-date="">
+        <video controls>
+          <source src="" type="">
+          Your browser does not support the video tag.
+        </video>
+        <p class="title"></p>
+        <p class="sno"></p>
+        <p class="description"></p>
+        <p class="date"></p>
+      </div>
+    </section>
+    <section id="animation">
+      <div class="project-card" date-date="">
+        <video controls>
+          <source src="" type="">
+          Your browser does not support the video tag.
+        </video>
+        <p class="title"></p>
+        <p class="sno"></p>
+        <p class="description"></p>
+        <p class="date"></p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <img src="Assets/favicon.ico" alt="">
+    <p>Pritam's Portfolio | Student | End Of Page | Web Developer | Video Editor</p>
+  </footer>
+  <script src="filter.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
