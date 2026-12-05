@@ -614,3 +614,38 @@ body.light-theme .illustration-viewer { background: rgba(18,42,55,.86); }
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .js-enhanced main section.reveal-ready { opacity: 1; transform: none; }
 }
+/* BRIGHTER DARK MODE — subtle intensity adjustment */
+body:not(.light-theme) {
+  --page: #243746;
+  --surface: rgba(53, 77, 94, .88);
+  --surface-2: rgba(64, 91, 109, .96);
+  --surface-soft: rgba(255, 255, 255, .085);
+
+  --text: #f5fbff;
+  --muted: #d0dfe7;
+  --muted-2: #a9bdc9;
+
+  --line: rgba(220, 241, 249, .20);
+  --line-strong: rgba(220, 241, 249, .30);
+
+  --accent: #7bd3ed;
+  --accent-strong: #39acd1;
+  --accent-soft: rgba(105, 200, 232, .19);
+
+  --shadow: 0 24px 65px rgba(5, 17, 27, .22);
+  --shadow-soft: 0 12px 34px rgba(5, 17, 27, .15);
+
+  background:
+    radial-gradient(ellipse at 12% 5%, rgba(80, 177, 207, .22), transparent 34rem),
+    radial-gradient(ellipse at 90% 24%, rgba(115, 170, 198, .18), transparent 32rem),
+    linear-gradient(145deg, #223442, #2a4050 52%, #213644);
+}
+
+body:not(.light-theme) header,
+body:not(.light-theme) footer {
+  background: rgba(48, 72, 88, .88);
+}
+
+body:not(.light-theme) main > section:not(#home):not(#about):not(#contact) {
+  background-color: rgba(49, 72, 88, .78);
+}
